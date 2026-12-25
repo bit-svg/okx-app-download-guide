@@ -1,2 +1,21 @@
-# okx-app-download-guide
-欧易 OKX 客户端下载与安装说明（安卓 / iOS / Windows / macOS）
+# 欧易 OKX 客户端下载与安装说明
+
+整理欧易 OKX 在安卓、iOS、Windows 与 macOS 上的下载入口、安装步骤与常见问题处理。
+
+## 各端入口
+
+- 下载总览：https://zhzc-okx.com.cn/zh-hans/zh/index.html
+- 安装步骤与失败排查：https://zhzc-okx.com.cn/zh-hans/zh/download.html
+
+## 常见问题
+
+| 现象 | 处理 |
+| --- | --- |
+| Windows 提示"已保护你的电脑" | 更多信息 → 仍要运行 |
+| macOS 提示"无法验证开发者" | 系统设置 → 隐私与安全性 → 仍要打开 |
+| 登录提示验证失败 | 检查系统时间是否开启自动同步 |
+| 安装到一半中断 | 磁盘至少预留 1GB 后重装 |
+
+## 说明
+
+本页为使用说明与检索整理，不托管任何安装包；下载请以对应页面内的最新说明为准。
